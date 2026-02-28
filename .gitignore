@@ -1,0 +1,12 @@
+node_modules/
+biteburn.db
+.DS_Store
+*.log
+dist/
+build/
+.env
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
